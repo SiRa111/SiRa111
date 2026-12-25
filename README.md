@@ -1,5 +1,5 @@
 # 💫 About Me:
-🚀 I am currently building OAuth 2.0 flows that don't leak tokens using Java Spring Boot.<br>🤝 I'm looking to collaborate on projects at the intersection of backend, finance and ML (aka algo trading).<br>🤔 I'm looking for building low-latency systems with predictive ML models.<br>🌱 I'm currently learning Deployment pipelines and DevOps - filling the gaps between localhost and production<br>💬 Ask me about Authentications :)<br>
+🚀 Breaking and building AI agents. 
 
 
 ## 🌐 Socials:
