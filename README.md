@@ -23,6 +23,6 @@ Currently learning, building, and occasionally arguing with my AI.
 ![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=dark)
 
 ---
-![Claude Code](https://media1.tenor.com/m/795z6d2IBDcAAAAd/claude-claude-code.gif)
+![Claude Code](https://media1.tenor.com/m/795z6d2IBDcAAAAd/claude-claude-code.gif)   
 Not quite my tempo
 
