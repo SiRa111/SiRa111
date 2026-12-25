@@ -23,6 +23,6 @@ Currently learning, building, and occasionally arguing with my AI.
 ![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=dark)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=SiRa111&icon=2&color=3)](https://visitcount.itsvg.in)
+<img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/0e608e56-11bb-48bb-8b72-e0b59e9dc815" />
 Not quite my tempo
 
