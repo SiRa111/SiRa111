@@ -24,7 +24,5 @@ Currently learning, building, and occasionally arguing with my AI.
 
 ---
 [![](https://visitcount.itsvg.in/api?id=SiRa111&icon=2&color=3)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-<img width="540" height="304" alt="899f5b0eddb360df74e77815655eebf9_720w (1)" src="https://github.com/user-attachments/assets/2e7fcaa7-edc2-4778-9d64-a46d923422d0" />
+Not quite my tempo
 
