@@ -1,10 +1,11 @@
-<img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/3b749008-a36d-499a-ac81-cb124f206c77" />
+<img width="1916" height="821" alt="file_000000005f1c91f4a9746cfab3c75d5d" src="https://github.com/user-attachments/assets/3de73a24-66ba-447d-b7d3-83308a448bae" />
+
 
 
 # Hi, I'm Simran
 Breaking and building AI agents.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&duration=3000&pause=573&color=F736A4&width=435&lines=Hello.+Its+Simran+%3A%29;Lorem+Ispsum+Dimsum;This+is+just+a+decoration+;Yeah+my+AI+is+doing+this+too)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&size=9&duration=3000&pause=573&color=F736A4&width=435&lines=Hello.+Its+Simran+%3A%29;Lorem+Ispsum+Dimsum;This+is+just+a+decoration+;Yeah+my+AI+is+doing+this+too)](https://git.io/typing-svg)
 
 ## About me
 Building things, breaking things, and figuring out how they work.
