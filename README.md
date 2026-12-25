@@ -4,9 +4,9 @@
 # Hi, I'm Simran
 Breaking and building AI agents.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/demo/?font=Orbitron&duration=3000&pause=573&color=F736A4&lines=Hello.+Its+Simran+%3A%29;Lorem+Ispsum+Dimsum;This+is+just+a+decoration+;Yeah+my+AI+is+doing+this+too" />
-</p>
+![Typing SVG](https://readme-typing-svg.demolab.com/demo/?font=Orbitron&duration=3000&pause=573&color=F736A4&lines=Hello.+Its+Simran+%3A%29;Lorem+Ispsum+Dimsum;This+is+just+a+decoration+;Yeah+my+AI+is+doing+this+too)
+
+
 ## About me
 Building things, breaking things, and figuring out how they work.
 
